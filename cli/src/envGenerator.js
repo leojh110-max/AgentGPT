@@ -106,7 +106,6 @@ export const doesEnvFileExist = () => {
 export const testEnvFile = () => {
   const data = fs.readFileSync(ENV_PATH, "utf8");
 
-  // Make a fake definition to compare the keys of
   const envDefinition = getEnvDefinition({}, "", "", "", "");
 
   const lines = data
